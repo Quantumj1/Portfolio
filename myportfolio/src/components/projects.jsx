@@ -26,11 +26,11 @@ const Projects = () => {
       demo: 'https://deepwork.vercel.app/'
     },
     {
-      title: 'David Cho Resturant',
-      description: 'Real-time currency converter app with live exchange rates and historical data charts.',
-      technologies: ['React', 'Node.js', 'Express', 'Tailwind CSS'],
-      github: 'https://github.com/Quantumj1/Currency_Converter-capstone-.git',
-      demo: 'https://currency-converter-capstone.vercel.app/'
+      title: 'David Cho Restaurant',
+      description: 'A restaurant website showcasing the menu, location, and online ordering features.',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
+      github: 'https://github.com/Quantumj1/Coursera_Web_Dev.git',
+      demo: 'https://coursera-web-dev-eight.vercel.app/'
     },
   ];
 

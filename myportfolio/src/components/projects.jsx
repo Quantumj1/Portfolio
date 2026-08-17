@@ -5,13 +5,6 @@ import { Link } from 'react-router-dom';
 const Projects = () => {
   const projects = [
     {
-      title: 'Portfolio Website',
-      description: 'This very site! Modern personal portfolio built with React, Tailwind CSS, and Vite. Includes smooth animations and responsive navigation.',
-      technologies: ['React', 'Tailwind CSS', 'Vite', 'React Router'],
-      github: 'https://github.com/Quantumj1/Portfolio.git',
-      demo: 'https://osafobuild.vercel.app/'
-    },
-    {
       title: 'Currency Converter',
       description: 'Real-time currency converter app with live exchange rates and historical data charts.',
       technologies: ['React', 'Node.js', 'Express', 'Tailwind CSS'],
